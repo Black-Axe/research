@@ -1,0 +1,10 @@
+{"step": 1, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 2.98, "dollars": 0}
+{"step": 2, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 1.64, "dollars": 0}
+{"step": 3, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 3.04, "dollars": 0}
+{"step": 4, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 2.46, "dollars": 0}
+{"step": 5, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 5.01, "dollars": 0}
+{"step": 6, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 4.44, "dollars": 0}
+{"step": 7, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 9.56, "dollars": 0}
+{"step": 8, "model": "qwen4-pruned-q4", "passed": false, "tests_passed": true, "stopped": "error_max_turns", "rescued": true, "minutes": 7.97, "dollars": 0}
+{"step": 9, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 5.33, "dollars": 0}
+{"step": 10, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 3.79, "dollars": 0}

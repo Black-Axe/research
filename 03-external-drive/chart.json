@@ -1,0 +1,7 @@
+{
+  "title": "T7 whole-call time: cold versus warm",
+  "subtitle": "Fixed-length benchmark job; median ratio; warm call = 1",
+  "max": 4,
+  "series": ["Cold T7", "Warm T7"],
+  "rows": [["Relative time", [3.706, 1]]]
+}

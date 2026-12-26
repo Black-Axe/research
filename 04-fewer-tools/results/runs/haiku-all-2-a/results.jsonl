@@ -1,0 +1,10 @@
+{"step": 1, "model": "claude-haiku-5-5", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.38, "dollars": 0.005849910000000001}
+{"step": 2, "model": "claude-haiku-5-5", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.25, "dollars": 0.00434737}
+{"step": 3, "model": "claude-haiku-5-5", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.53, "dollars": 0.00778388}
+{"step": 4, "model": "claude-haiku-5-5", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.34, "dollars": 0.005841550000000001}
+{"step": 5, "model": "claude-haiku-5-5", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.62, "dollars": 0.00998049}
+{"step": 6, "model": "claude-haiku-5-5", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.37, "dollars": 0.00625369}
+{"step": 7, "model": "claude-haiku-5-5", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.43, "dollars": 0.00692692}
+{"step": 8, "model": "claude-haiku-5-5", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.63, "dollars": 0.009840580000000002}
+{"step": 9, "model": "claude-haiku-5-5", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 1.28, "dollars": 0.018868640000000002}
+{"step": 10, "model": "claude-haiku-5-5", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 1.11, "dollars": 0.018751660000000003}

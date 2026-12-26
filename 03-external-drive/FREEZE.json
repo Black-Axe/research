@@ -1,0 +1,24 @@
+{
+  "files": {
+    "analysis/analyze.py": "b2b96892c49a3c361125910b369162261728b702fa7886ae5943a580c9c7f0cf",
+    "analysis/test_analyze.py": "2540b9bca4c35da4ac5cf0129951494edf958f6357c247deb61937e8fe0ee303",
+    "runner/gates.py": "3454e178d8713ae8b1f40112901da178477f9d1ca1f51e0202e8b06ecef42ae2",
+    "runner/hwtest.py": "d91c1124174095497c91f3c133e79400436d296d9462c1820ae6c9cf2ab7380a",
+    "runner/residency.py": "4ba4ec98c957913582bbf6f5ef134e7ffe0a38ea8b1421b320ee3a152602f085",
+    "runner/run.py": "a4fe23ef9d809deaefd138b3af7281bd3abdf6b961e7ec652c20aa07f2ff802d",
+    "runner/safety.py": "9ddb0b85cadfe12b6e541402216ba45475b1a59eae008a65a087507cd121d5d1",
+    "runner/test_safety.py": "e74cfd7351a011c2dd6f509f332c69e690a68043e3044121d44d514dc194d6fa",
+    "schedule.json": "e2b9b7295786cb8329c9224402c0e30faf23f40293f0cee401549e42bfff1228",
+    "study.json": "e750a25f2753dd251f9fa9ad05d8b5347c41689d3bd1008bb43004e6e15af653"
+  },
+  "frozen_at": "2026-12-20T14:55:56-05:00",
+  "plan_sha256": "e8eebc3d9bc601b7ab1844e349da07ca17b39c29027f633c18c2639a69eae200",
+  "previous": [
+    {
+      "frozen_at": "2026-12-19T19:03:24-05:00",
+      "version": 1
+    }
+  ],
+  "study": "04-ssd-offload-cost",
+  "version": 2
+}

@@ -1,0 +1,12 @@
+{
+ "project": "shiftplan",
+ "pkg": "shiftplan",
+ "overview": "shiftplan helps a small team (a café, a community kitchen) plan shifts and spot double bookings. The rota lives\nin a shared spreadsheet; a script reads it into `Shift` objects and asks shiftplan for problems before the rota is\npublished on Friday.\n\nTimes are naive local `datetime`s. The teams using it work in one time zone and nobody has asked for more.",
+ "architecture": "- `schedule.py` defines `Shift` (person, start, end) and `conflicts`, which reports pairs of shifts that book the same\n  person twice. A shift without an end gets the default length, `DEFAULT_SHIFT_HOURS`.\n- `errors.py` holds the package's error classes.\n- `vendor/timeutil.py` has small helpers for time spans.\n\nShifts that cross midnight are ordinary shifts whose end is on the next day (#77).",
+ "glossary": "- **Shift**: one person working from a start time to an end time.\n- **Rota**: the list of shifts for a week.\n- **Conflict / double booking**: two shifts for the same person that overlap in time.\n- **Back-to-back**: one shift ending exactly when the next starts. Common for split days.\n- **Default length**: the length used when a shift has no end, currently 7.5 hours (#80).",
+ "data_formats": "Shifts come from a spreadsheet as a person's name, a start time and an optional end time. Lengths are typed by hand\nin a \"hours\" column, so their shape varies: some people type `90m`, some `1h30m`, and the HR system's export uses\nISO 8601 durations.",
+ "layout": "shiftplan/\n  CHANGELOG.md\n  README.md\n  pyproject.toml\n  scripts/\n    check.py\n  src/shiftplan/\n    __init__.py\n    errors.py\n    schedule.py\n    vendor/\n      __init__.py\n      timeutil.py\n  tests/\n    __init__.py\n    test_defaults.py\n    test_schedule.py",
+ "vendor_history": "`vendor/timeutil.py` is `spanlib` 2.0.4, copied in for 1.0.0 (#61). We used two functions out of a large library\nwith a C extension that didn't build on the café's old laptop.",
+ "troubleshooting": "**Every shift conflicts with itself.** `conflicts` compares each pair once; passing the same `Shift` object twice\nwill report it. Deduplicate first.\n\n**Odd results around daylight-saving changes.** Times are naive, so a shift across the change is off by an hour.\nKnown and accepted.",
+ "decisions": "- **Naive local times.** One time zone per team; time-zone support would double the code.\n- **Pairs, not groups.** `conflicts` reports pairs; three overlapping shifts give three pairs. Simple to read."
+}

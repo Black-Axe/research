@@ -1,0 +1,1 @@
+{"title": "Coding steps passed, by copy of one model", "subtitle": "Steps passed of 16; plain 3-bit not shown (1 of 16; 0 of 5, stopped)", "max": 16, "series": ["4-bit", "Cut, 4-bit", "3-bit calibrated"], "rows": [["Run 1", [15, 15, 14]], ["Run 2", [15, 13, 13]], ["Run 3", [14, 14, 13]]]}

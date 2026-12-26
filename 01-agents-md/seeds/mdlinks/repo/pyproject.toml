@@ -1,0 +1,6 @@
+[project]
+name = "mdlinks"
+version = "0.2.0"
+description = "Find broken in-page links in Markdown notes."
+requires-python = ">=3.9"
+dependencies = []

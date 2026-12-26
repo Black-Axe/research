@@ -1,0 +1,658 @@
+{
+  "P1": {
+    "blocks": {
+      "1": 10,
+      "2": 10
+    },
+    "failed": 0,
+    "max_resident_gb_after": 18.001,
+    "per_call": [
+      {
+        "holds": true,
+        "id": "s1-b1-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b1-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b2-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b2-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b3-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b3-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b4-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b4-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b5-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b5-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b6-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b6-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b7-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b7-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b8-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b8-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b9-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 958985,
+          "other": 101063,
+          "table": 38040
+        },
+        "resident_gb_after": 17.991
+      },
+      {
+        "holds": true,
+        "id": "s1-b9-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b10-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s1-b10-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b1-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b1-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b2-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b2-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b3-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b3-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b4-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b4-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b5-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b5-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b6-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b6-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b7-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b7-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38096
+        },
+        "resident_gb_after": 18.001
+      },
+      {
+        "holds": true,
+        "id": "s2-b8-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b8-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b9-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b9-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38096
+        },
+        "resident_gb_after": 18.001
+      },
+      {
+        "holds": true,
+        "id": "s2-b10-intwarm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      },
+      {
+        "holds": true,
+        "id": "s2-b10-t7warm",
+        "pages": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 703142
+        },
+        "res_after": {
+          "experts": 959349,
+          "other": 101268,
+          "table": 38041
+        },
+        "resident_gb_after": 18.0
+      }
+    ],
+    "warm_calls": 40
+  },
+  "P2": {
+    "blocks": {
+      "1": 10,
+      "2": 10
+    },
+    "by_session": {
+      "1": 3.5872848837209306,
+      "2": 3.7961878628948504
+    },
+    "high": 3.73701230228471,
+    "low": 3.608,
+    "median": 3.706328597871687
+  },
+  "P3": {
+    "blocks": {
+      "1": 10,
+      "2": 10
+    },
+    "by_session": {
+      "1": -0.0008034487830581583,
+      "2": 0.0021222321793896715
+    },
+    "high": 0.005266666959734767,
+    "low": 0.0005084992009298794,
+    "median": 0.0016222627453517102
+  },
+  "invalid_calls": [],
+  "prefetch": {
+    "ids_used": [
+      "s2-b3-intwarm",
+      "s2-b5-intwarm",
+      "s2-b7-intwarm",
+      "s2-b9-intwarm"
+    ],
+    "not_used": {
+      "calls": 16,
+      "max_table_pages_after": 38041,
+      "median_write_tps": 68.2815
+    },
+    "used": {
+      "calls": 4,
+      "max_table_pages_after": 38096,
+      "median_write_tps": 68.826
+    }
+  }
+}

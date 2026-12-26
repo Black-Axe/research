@@ -1,0 +1,62 @@
+{
+  "title": "Runs that passed every hidden check",
+  "subtitle": "Its own tests passed in 40 of 40 runs, with either ticket.",
+  "series": [
+    "Original ticket",
+    "Clarified ticket"
+  ],
+  "rows": [
+    [
+      "Notification preview",
+      [
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    ],
+    [
+      "Job log",
+      [
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          10
+        ]
+      ]
+    ],
+    [
+      "Bill splitting",
+      [
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ]
+      ]
+    ],
+    [
+      "All three tasks",
+      [
+        [
+          14,
+          20
+        ],
+        [
+          20,
+          20
+        ]
+      ]
+    ]
+  ]
+}

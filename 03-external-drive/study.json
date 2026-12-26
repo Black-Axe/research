@@ -1,0 +1,80 @@
+{
+  "title": "Qwen4 file-cache residency and cold-start cost on the internal SSD and a Samsung T7",
+  "method": [
+    "runner/**",
+    "analysis/**"
+  ],
+  "schedule": {
+    "file": "schedule.json",
+    "id": "s{session}-b{block}-{kind}",
+    "select": [
+      "*"
+    ]
+  },
+  "setups": {
+    "m5pro": {
+      "llama_cpp": "1.2.0 (build 13368, commit 7b923e60a)",
+      "macos_build": "26B131",
+      "runbox_sb_sha256": "df9c1303f7ce7864d7d11840f6a48d562af263c50b7ae0d9b2ae06d32ad2c677",
+      "runbox_sha256": "8232c2924228a7abbb6a94bbb7542b4d3dcae18addb3637649c6adf767345084",
+      "model_sha256_int": "14a0dcf6a794c5b5ea986552611e725f4ffb7be1ceb1a1b24cd0cffa9da26dc6",
+      "model_sha256_t7": "14a0dcf6a794c5b5ea986552611e725f4ffb7be1ceb1a1b24cd0cffa9da26dc6",
+      "t7_filesystem": "apfs",
+      "t7_volume_uuid": "47484795-B60C-4DC4-8687-8F67D490CEAB"
+    }
+  },
+  "predictions": [
+    {
+      "id": "P1",
+      "text": "After every warm call, the table's resident pages are under 6% of its pages and the model file's resident pages total under 18.5 GB (post-call file-cache residency, not peak memory)."
+    },
+    {
+      "id": "P2",
+      "text": "On the T7, a cold call's wall time is at least 2x a warm call's (95% interval of the median per-block ratio at or above 2)."
+    },
+    {
+      "id": "P3",
+      "text": "Warm writing speed from the T7 is within 5% of warm writing speed from the internal SSD (95% interval of the median per-block difference inside -5% to +5%)."
+    }
+  ],
+  "selfcheck": [
+    [
+      "python3",
+      "-I",
+      "runner/test_safety.py"
+    ],
+    [
+      "python3",
+      "-I",
+      "analysis/test_analyze.py"
+    ]
+  ],
+  "reproduce": [
+    {
+      "cmd": [
+        "python3",
+        "-I",
+        "analysis/analyze.py"
+      ],
+      "outputs": [
+        "results/predictions.json",
+        "results/summary.json"
+      ]
+    }
+  ],
+  "infra_errors": [
+    "bench_start",
+    "t7_remount",
+    "thermal",
+    "interference"
+  ],
+  "artifacts_required": [
+    "meta.json",
+    "res_before.json",
+    "res_after.json",
+    "bench.json",
+    "bench.log",
+    "watchdog.json",
+    "thermal.json"
+  ]
+}

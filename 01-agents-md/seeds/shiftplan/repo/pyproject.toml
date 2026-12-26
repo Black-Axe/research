@@ -1,0 +1,6 @@
+[project]
+name = "shiftplan"
+version = "1.1.0"
+description = "Plan a small team's shifts and spot double bookings."
+requires-python = ">=3.9"
+dependencies = []

@@ -1,0 +1,53 @@
+import argparse, sys
+from datetime import date
+from pathlib import Path
+from . import storage
+from .forecast import projected_date
+from .goal import required_monthly
+from .importer import import_csv
+from .goal import Goal
+from .recurring import apply_rule
+from .money import parse_amount, format_money
+from .pace import status
+def main():
+    ap = argparse.ArgumentParser(prog="condo"); ap.add_argument("--data", required=True)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    a = sub.add_parser("add"); a.add_argument("date"); a.add_argument("amount"); a.add_argument("--note", default="")
+    g = sub.add_parser("goal"); g.add_argument("target"); g.add_argument("date"); g.add_argument("--start-date", required=True); g.add_argument("--start", default="0")
+    s = sub.add_parser("status"); s.add_argument("--today")
+    r2 = sub.add_parser("report"); r2.add_argument("--today")
+    i = sub.add_parser("import"); i.add_argument("file")
+    rc = sub.add_parser("recur"); rc.add_argument("first"); rc.add_argument("amount"); rc.add_argument("--until", required=True); rc.add_argument("--note", default="")
+    w = sub.add_parser("withdraw"); w.add_argument("date"); w.add_argument("amount"); w.add_argument("--note", default="")
+    x = ap.parse_args()
+    try:
+        ledger = storage.load(x.data)
+        if x.cmd == "add":
+            d = ledger.add(date.fromisoformat(x.date), parse_amount(x.amount), x.note); storage.save(x.data, ledger)
+            print(f"Added {format_money(d.cents)} on {d.date}")
+        elif x.cmd == "withdraw":
+            d = ledger.withdraw(date.fromisoformat(x.date), parse_amount(x.amount), x.note); storage.save(x.data, ledger)
+            print(f"Withdrew {format_money(-d.cents)} on {d.date}")
+        elif x.cmd == "recur":
+            n = apply_rule(ledger, date.fromisoformat(x.first), parse_amount(x.amount), date.fromisoformat(x.until), x.note); storage.save(x.data, ledger)
+            print(f"Added {n}")
+        elif x.cmd == "goal":
+            goal = Goal(parse_amount(x.target), date.fromisoformat(x.date), date.fromisoformat(x.start_date), parse_amount(x.start))
+            storage.save_goal(x.data, goal); print(f"Goal {format_money(goal.target_cents)} by {goal.target_date}")
+        elif x.cmd == "import":
+            added, skipped = import_csv(ledger, Path(x.file).read_text()); storage.save(x.data, ledger)
+            print(f"Imported {added}, skipped {skipped}")
+        else:
+            goal = storage.load_goal(x.data)
+            if goal is None: raise ValueError("no goal set")
+            r = status(goal, ledger, (today := date.fromisoformat(x.today) if x.today else date.today()))
+            if x.cmd == "report":
+                when = projected_date(goal, ledger, today)
+                print(f"Saved: {format_money(r['saved'])}\nTarget: {format_money(goal.target_cents)} by {goal.target_date}")
+                print(f"Status: {r['state']} ({format_money(r['diff'])})\nNeeded per month: {format_money(required_monthly(goal, today, r['saved']))}")
+                print(f"Projected: {when or 'unknown'}")
+                return
+            print(f"Saved {format_money(r['saved'])} of {format_money(goal.target_cents)} ({r['state']})")
+    except (ValueError, OSError) as e:
+        print(f"error: {e}", file=sys.stderr); sys.exit(2)
+main()

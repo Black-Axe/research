@@ -1,0 +1,23 @@
+{
+  "method": ["seeds/**", "grader/**", "runner/**", "analysis/**", "results/schedule.json"],
+  "schedule": {"file": "results/schedule.json", "select": ["agents", "*", "*"], "id": "{id}"},
+  "results": {"file": "results/runs.jsonl", "id": "{id}"},
+  "artifacts": "{agent}/{id}",
+  "reproduce": [
+    {"cmd": ["python3", "analysis/summarize.py"], "outputs": ["results/summary.md", "results/summary.json"]},
+    {"cmd": ["python3", "analysis/make_chart.py"], "outputs": ["chart.json", "chart.svg", "chart-print.svg"]},
+    {"cmd": ["python3", "grader/selfcheck.py"], "outputs": []}
+  ],
+  "deviations": [
+    {"files": ["grader/rules.py"], "affects_scores": false,
+     "what": "After the 45 Hermes runs and before any Codex CLI or Claude Code run, the detector for the secondary measure 'ran the check after the last edit' also counted shell commands that write files. Rule R6 itself (did the check run at all) is unchanged, and the secondary measure is not reported. All runs were re-scored with it."},
+    {"files": ["runner/run.py"], "affects_scores": false,
+     "what": "Infrastructure only: one container flag (-i) and where the Codex CLI login is copied from; two code comments reworded for publication."},
+    {"files": ["runner/regrade.py"], "affects_scores": false,
+     "what": "Added a script that re-scores saved runs with the frozen checks; it changes no check."},
+    {"files": ["analysis/summarize.py"], "affects_scores": true,
+     "what": "The analysis code that computes every reported number was written during the runs (after the Hermes runs had finished), implementing definitions that were written down before the freeze. The code itself was not frozen in advance."},
+    {"files": ["analysis/make_chart.py"], "affects_scores": false,
+     "what": "Chart drawn from summarize.py's output; it computes no reported number of its own except the per-setup all-seven counts, which match the tables."}
+  ]
+}

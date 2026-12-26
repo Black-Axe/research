@@ -1,0 +1,10 @@
+{"step": 1, "model": "claude-sonnet-5-6", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.18, "dollars": 0.06616720000000001}
+{"step": 2, "model": "claude-sonnet-5-6", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.19, "dollars": 0.0503397}
+{"step": 3, "model": "claude-sonnet-5-6", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.21, "dollars": 0.0499873}
+{"step": 4, "model": "claude-sonnet-5-6", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.22, "dollars": 0.0515646}
+{"step": 5, "model": "claude-sonnet-5-6", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.15, "dollars": 0.04678589999999999}
+{"step": 6, "model": "claude-sonnet-5-6", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.12, "dollars": 0.0426399}
+{"step": 7, "model": "claude-sonnet-5-6", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.17, "dollars": 0.049685599999999996}
+{"step": 8, "model": "claude-sonnet-5-6", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.27, "dollars": 0.0653562}
+{"step": 9, "model": "claude-sonnet-5-6", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.49, "dollars": 0.10390619999999999}
+{"step": 10, "model": "claude-sonnet-5-6", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.38, "dollars": 0.09624300000000001}

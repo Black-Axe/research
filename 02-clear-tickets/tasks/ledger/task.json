@@ -1,0 +1,2 @@
+{"module": "money.py", "clarified_checks": ["test_round_ties", "test_split_order"],
+ "clarification": "variant-b adds: exact halves round away from zero; shares with the extra cent come first."}

@@ -1,0 +1,24 @@
+{"name": "haiku", "effort": "high", "run": 1, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 10.88, "dollars": 0.48074648000000014}
+{"name": "haiku", "effort": "low", "run": 1, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 4.49, "dollars": 0.05206943000000001}
+{"name": "haiku", "effort": "low", "run": 2, "builds": true, "checks": 11, "failed": [9], "stopped": "", "minutes": 5.06, "dollars": 0.06320187999999999}
+{"name": "haiku", "effort": "low", "run": 3, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 4.55, "dollars": 0.05693791}
+{"name": "opus", "effort": "high", "run": 1, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 5.51, "dollars": 1.255487}
+{"name": "opus", "effort": "high", "run": 2, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 5.66, "dollars": 1.3557819999999998}
+{"name": "opus", "effort": "low", "run": 1, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 4.94, "dollars": 1.1939867999999998}
+{"name": "opus", "effort": "low", "run": 2, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 4.73, "dollars": 1.1034004000000002}
+{"name": "opus", "effort": "low", "run": 3, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 3.99, "dollars": 0.9564980000000001}
+{"name": "sonnet", "effort": "high", "run": 1, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 2.87, "dollars": 0.43649499999999997}
+{"name": "sonnet", "effort": "high", "run": 2, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 4.52, "dollars": 0.4986859}
+{"name": "sonnet", "effort": "high", "run": 3, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 2.75, "dollars": 0.416207}
+{"name": "sonnet", "effort": "low", "run": 1, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 2.17, "dollars": 0.3399998}
+{"name": "sonnet", "effort": "low", "run": 2, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 2.62, "dollars": 0.39546309999999996}
+{"name": "sonnet", "effort": "low", "run": 3, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 1.95, "dollars": 0.2911461}
+{"name": "haiku", "model": "claude-haiku-5-5", "run": 1, "builds": true, "checks": 10, "failed": [7, 11], "stopped": "", "minutes": 6.38, "dollars": 0.08144997000000001}
+{"name": "haiku", "model": "claude-haiku-5-5", "run": 2, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 7.45, "dollars": 0.21794660999999999}
+{"name": "haiku", "model": "claude-haiku-5-5", "run": 3, "builds": true, "checks": 11, "failed": [9], "stopped": "", "minutes": 5.28, "dollars": 0.06755574}
+{"name": "opus", "model": "claude-opus-5-6", "run": 1, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 3.82, "dollars": 0.8827918}
+{"name": "opus", "model": "claude-opus-5-6", "run": 2, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 4.53, "dollars": 1.0157064}
+{"name": "opus", "model": "claude-opus-5-6", "run": 3, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 5.13, "dollars": 1.2440102}
+{"name": "sonnet", "model": "claude-sonnet-5-6", "run": 1, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 1.98, "dollars": 0.3297322}
+{"name": "sonnet", "model": "claude-sonnet-5-6", "run": 2, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 2.38, "dollars": 0.3550688}
+{"name": "sonnet", "model": "claude-sonnet-5-6", "run": 3, "builds": true, "checks": 12, "failed": [], "stopped": "", "minutes": 2.53, "dollars": 0.36627290000000007}

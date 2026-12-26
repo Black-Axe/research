@@ -1,0 +1,28 @@
+import json
+from datetime import date
+from pathlib import Path
+from .goal import Goal
+from .ledger import Ledger
+def _read(path):
+    if not Path(path).exists(): return {"deposits": []}
+    data = json.loads(Path(path).read_text())
+    if not isinstance(data, dict): raise ValueError("bad data file")
+    return data
+def _rows(ledger):
+    return [{"date": d.date.isoformat(), "cents": d.cents, "note": d.note} for d in ledger.deposits()]
+def save(path, ledger):
+    data = _read(path); data["deposits"] = _rows(ledger)
+    Path(path).write_text(json.dumps(data))
+def load(path):
+    ledger = Ledger()
+    try:
+        for d in _read(path)["deposits"]: ledger.add(date.fromisoformat(d["date"]), d["cents"], d.get("note", ""))
+    except (KeyError, TypeError, AttributeError) as e: raise ValueError(f"bad data file: {e}")
+    return ledger
+def save_goal(path, goal):
+    data = _read(path)
+    data["goal"] = [goal.target_cents, goal.target_date.isoformat(), goal.start_date.isoformat(), goal.start_cents]
+    Path(path).write_text(json.dumps(data))
+def load_goal(path):
+    g = _read(path).get("goal")
+    return None if g is None else Goal(g[0], date.fromisoformat(g[1]), date.fromisoformat(g[2]), g[3])

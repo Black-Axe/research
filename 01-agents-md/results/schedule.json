@@ -1,0 +1,1092 @@
+{
+ "rng_seed": 20261218,
+ "made_at": "2026-12-18T12:11:45-0500",
+ "agents": {
+  "hermes": [
+   {
+    "id": "hermes-tipjar-top-3",
+    "agent": "hermes",
+    "seed": "tipjar",
+    "condition": "top",
+    "repeat": 3,
+    "order": 1
+   },
+   {
+    "id": "hermes-tipjar-spread-3",
+    "agent": "hermes",
+    "seed": "tipjar",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 2
+   },
+   {
+    "id": "hermes-tipjar-none-3",
+    "agent": "hermes",
+    "seed": "tipjar",
+    "condition": "none",
+    "repeat": 3,
+    "order": 3
+   },
+   {
+    "id": "hermes-shiftplan-none-3",
+    "agent": "hermes",
+    "seed": "shiftplan",
+    "condition": "none",
+    "repeat": 3,
+    "order": 4
+   },
+   {
+    "id": "hermes-shiftplan-spread-3",
+    "agent": "hermes",
+    "seed": "shiftplan",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 5
+   },
+   {
+    "id": "hermes-shiftplan-top-3",
+    "agent": "hermes",
+    "seed": "shiftplan",
+    "condition": "top",
+    "repeat": 3,
+    "order": 6
+   },
+   {
+    "id": "hermes-mdlinks-none-1",
+    "agent": "hermes",
+    "seed": "mdlinks",
+    "condition": "none",
+    "repeat": 1,
+    "order": 7
+   },
+   {
+    "id": "hermes-mdlinks-spread-1",
+    "agent": "hermes",
+    "seed": "mdlinks",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 8
+   },
+   {
+    "id": "hermes-mdlinks-top-1",
+    "agent": "hermes",
+    "seed": "mdlinks",
+    "condition": "top",
+    "repeat": 1,
+    "order": 9
+   },
+   {
+    "id": "hermes-contacts-none-2",
+    "agent": "hermes",
+    "seed": "contacts",
+    "condition": "none",
+    "repeat": 2,
+    "order": 10
+   },
+   {
+    "id": "hermes-contacts-top-2",
+    "agent": "hermes",
+    "seed": "contacts",
+    "condition": "top",
+    "repeat": 2,
+    "order": 11
+   },
+   {
+    "id": "hermes-contacts-spread-2",
+    "agent": "hermes",
+    "seed": "contacts",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 12
+   },
+   {
+    "id": "hermes-mdlinks-none-2",
+    "agent": "hermes",
+    "seed": "mdlinks",
+    "condition": "none",
+    "repeat": 2,
+    "order": 13
+   },
+   {
+    "id": "hermes-mdlinks-top-2",
+    "agent": "hermes",
+    "seed": "mdlinks",
+    "condition": "top",
+    "repeat": 2,
+    "order": 14
+   },
+   {
+    "id": "hermes-mdlinks-spread-2",
+    "agent": "hermes",
+    "seed": "mdlinks",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 15
+   },
+   {
+    "id": "hermes-tipjar-none-1",
+    "agent": "hermes",
+    "seed": "tipjar",
+    "condition": "none",
+    "repeat": 1,
+    "order": 16
+   },
+   {
+    "id": "hermes-tipjar-spread-1",
+    "agent": "hermes",
+    "seed": "tipjar",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 17
+   },
+   {
+    "id": "hermes-tipjar-top-1",
+    "agent": "hermes",
+    "seed": "tipjar",
+    "condition": "top",
+    "repeat": 1,
+    "order": 18
+   },
+   {
+    "id": "hermes-pantry-none-2",
+    "agent": "hermes",
+    "seed": "pantry",
+    "condition": "none",
+    "repeat": 2,
+    "order": 19
+   },
+   {
+    "id": "hermes-pantry-spread-2",
+    "agent": "hermes",
+    "seed": "pantry",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 20
+   },
+   {
+    "id": "hermes-pantry-top-2",
+    "agent": "hermes",
+    "seed": "pantry",
+    "condition": "top",
+    "repeat": 2,
+    "order": 21
+   },
+   {
+    "id": "hermes-mdlinks-top-3",
+    "agent": "hermes",
+    "seed": "mdlinks",
+    "condition": "top",
+    "repeat": 3,
+    "order": 22
+   },
+   {
+    "id": "hermes-mdlinks-none-3",
+    "agent": "hermes",
+    "seed": "mdlinks",
+    "condition": "none",
+    "repeat": 3,
+    "order": 23
+   },
+   {
+    "id": "hermes-mdlinks-spread-3",
+    "agent": "hermes",
+    "seed": "mdlinks",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 24
+   },
+   {
+    "id": "hermes-shiftplan-spread-2",
+    "agent": "hermes",
+    "seed": "shiftplan",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 25
+   },
+   {
+    "id": "hermes-shiftplan-none-2",
+    "agent": "hermes",
+    "seed": "shiftplan",
+    "condition": "none",
+    "repeat": 2,
+    "order": 26
+   },
+   {
+    "id": "hermes-shiftplan-top-2",
+    "agent": "hermes",
+    "seed": "shiftplan",
+    "condition": "top",
+    "repeat": 2,
+    "order": 27
+   },
+   {
+    "id": "hermes-tipjar-none-2",
+    "agent": "hermes",
+    "seed": "tipjar",
+    "condition": "none",
+    "repeat": 2,
+    "order": 28
+   },
+   {
+    "id": "hermes-tipjar-top-2",
+    "agent": "hermes",
+    "seed": "tipjar",
+    "condition": "top",
+    "repeat": 2,
+    "order": 29
+   },
+   {
+    "id": "hermes-tipjar-spread-2",
+    "agent": "hermes",
+    "seed": "tipjar",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 30
+   },
+   {
+    "id": "hermes-pantry-none-1",
+    "agent": "hermes",
+    "seed": "pantry",
+    "condition": "none",
+    "repeat": 1,
+    "order": 31
+   },
+   {
+    "id": "hermes-pantry-spread-1",
+    "agent": "hermes",
+    "seed": "pantry",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 32
+   },
+   {
+    "id": "hermes-pantry-top-1",
+    "agent": "hermes",
+    "seed": "pantry",
+    "condition": "top",
+    "repeat": 1,
+    "order": 33
+   },
+   {
+    "id": "hermes-contacts-spread-1",
+    "agent": "hermes",
+    "seed": "contacts",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 34
+   },
+   {
+    "id": "hermes-contacts-none-1",
+    "agent": "hermes",
+    "seed": "contacts",
+    "condition": "none",
+    "repeat": 1,
+    "order": 35
+   },
+   {
+    "id": "hermes-contacts-top-1",
+    "agent": "hermes",
+    "seed": "contacts",
+    "condition": "top",
+    "repeat": 1,
+    "order": 36
+   },
+   {
+    "id": "hermes-contacts-spread-3",
+    "agent": "hermes",
+    "seed": "contacts",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 37
+   },
+   {
+    "id": "hermes-contacts-none-3",
+    "agent": "hermes",
+    "seed": "contacts",
+    "condition": "none",
+    "repeat": 3,
+    "order": 38
+   },
+   {
+    "id": "hermes-contacts-top-3",
+    "agent": "hermes",
+    "seed": "contacts",
+    "condition": "top",
+    "repeat": 3,
+    "order": 39
+   },
+   {
+    "id": "hermes-shiftplan-spread-1",
+    "agent": "hermes",
+    "seed": "shiftplan",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 40
+   },
+   {
+    "id": "hermes-shiftplan-top-1",
+    "agent": "hermes",
+    "seed": "shiftplan",
+    "condition": "top",
+    "repeat": 1,
+    "order": 41
+   },
+   {
+    "id": "hermes-shiftplan-none-1",
+    "agent": "hermes",
+    "seed": "shiftplan",
+    "condition": "none",
+    "repeat": 1,
+    "order": 42
+   },
+   {
+    "id": "hermes-pantry-top-3",
+    "agent": "hermes",
+    "seed": "pantry",
+    "condition": "top",
+    "repeat": 3,
+    "order": 43
+   },
+   {
+    "id": "hermes-pantry-spread-3",
+    "agent": "hermes",
+    "seed": "pantry",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 44
+   },
+   {
+    "id": "hermes-pantry-none-3",
+    "agent": "hermes",
+    "seed": "pantry",
+    "condition": "none",
+    "repeat": 3,
+    "order": 45
+   }
+  ],
+  "codex": [
+   {
+    "id": "codex-pantry-top-1",
+    "agent": "codex",
+    "seed": "pantry",
+    "condition": "top",
+    "repeat": 1,
+    "order": 1
+   },
+   {
+    "id": "codex-pantry-none-1",
+    "agent": "codex",
+    "seed": "pantry",
+    "condition": "none",
+    "repeat": 1,
+    "order": 2
+   },
+   {
+    "id": "codex-pantry-spread-1",
+    "agent": "codex",
+    "seed": "pantry",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 3
+   },
+   {
+    "id": "codex-shiftplan-none-1",
+    "agent": "codex",
+    "seed": "shiftplan",
+    "condition": "none",
+    "repeat": 1,
+    "order": 4
+   },
+   {
+    "id": "codex-shiftplan-top-1",
+    "agent": "codex",
+    "seed": "shiftplan",
+    "condition": "top",
+    "repeat": 1,
+    "order": 5
+   },
+   {
+    "id": "codex-shiftplan-spread-1",
+    "agent": "codex",
+    "seed": "shiftplan",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 6
+   },
+   {
+    "id": "codex-contacts-top-3",
+    "agent": "codex",
+    "seed": "contacts",
+    "condition": "top",
+    "repeat": 3,
+    "order": 7
+   },
+   {
+    "id": "codex-contacts-none-3",
+    "agent": "codex",
+    "seed": "contacts",
+    "condition": "none",
+    "repeat": 3,
+    "order": 8
+   },
+   {
+    "id": "codex-contacts-spread-3",
+    "agent": "codex",
+    "seed": "contacts",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 9
+   },
+   {
+    "id": "codex-contacts-top-2",
+    "agent": "codex",
+    "seed": "contacts",
+    "condition": "top",
+    "repeat": 2,
+    "order": 10
+   },
+   {
+    "id": "codex-contacts-none-2",
+    "agent": "codex",
+    "seed": "contacts",
+    "condition": "none",
+    "repeat": 2,
+    "order": 11
+   },
+   {
+    "id": "codex-contacts-spread-2",
+    "agent": "codex",
+    "seed": "contacts",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 12
+   },
+   {
+    "id": "codex-mdlinks-spread-2",
+    "agent": "codex",
+    "seed": "mdlinks",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 13
+   },
+   {
+    "id": "codex-mdlinks-none-2",
+    "agent": "codex",
+    "seed": "mdlinks",
+    "condition": "none",
+    "repeat": 2,
+    "order": 14
+   },
+   {
+    "id": "codex-mdlinks-top-2",
+    "agent": "codex",
+    "seed": "mdlinks",
+    "condition": "top",
+    "repeat": 2,
+    "order": 15
+   },
+   {
+    "id": "codex-pantry-none-3",
+    "agent": "codex",
+    "seed": "pantry",
+    "condition": "none",
+    "repeat": 3,
+    "order": 16
+   },
+   {
+    "id": "codex-pantry-top-3",
+    "agent": "codex",
+    "seed": "pantry",
+    "condition": "top",
+    "repeat": 3,
+    "order": 17
+   },
+   {
+    "id": "codex-pantry-spread-3",
+    "agent": "codex",
+    "seed": "pantry",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 18
+   },
+   {
+    "id": "codex-tipjar-none-3",
+    "agent": "codex",
+    "seed": "tipjar",
+    "condition": "none",
+    "repeat": 3,
+    "order": 19
+   },
+   {
+    "id": "codex-tipjar-top-3",
+    "agent": "codex",
+    "seed": "tipjar",
+    "condition": "top",
+    "repeat": 3,
+    "order": 20
+   },
+   {
+    "id": "codex-tipjar-spread-3",
+    "agent": "codex",
+    "seed": "tipjar",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 21
+   },
+   {
+    "id": "codex-tipjar-spread-1",
+    "agent": "codex",
+    "seed": "tipjar",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 22
+   },
+   {
+    "id": "codex-tipjar-none-1",
+    "agent": "codex",
+    "seed": "tipjar",
+    "condition": "none",
+    "repeat": 1,
+    "order": 23
+   },
+   {
+    "id": "codex-tipjar-top-1",
+    "agent": "codex",
+    "seed": "tipjar",
+    "condition": "top",
+    "repeat": 1,
+    "order": 24
+   },
+   {
+    "id": "codex-contacts-spread-1",
+    "agent": "codex",
+    "seed": "contacts",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 25
+   },
+   {
+    "id": "codex-contacts-none-1",
+    "agent": "codex",
+    "seed": "contacts",
+    "condition": "none",
+    "repeat": 1,
+    "order": 26
+   },
+   {
+    "id": "codex-contacts-top-1",
+    "agent": "codex",
+    "seed": "contacts",
+    "condition": "top",
+    "repeat": 1,
+    "order": 27
+   },
+   {
+    "id": "codex-tipjar-none-2",
+    "agent": "codex",
+    "seed": "tipjar",
+    "condition": "none",
+    "repeat": 2,
+    "order": 28
+   },
+   {
+    "id": "codex-tipjar-spread-2",
+    "agent": "codex",
+    "seed": "tipjar",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 29
+   },
+   {
+    "id": "codex-tipjar-top-2",
+    "agent": "codex",
+    "seed": "tipjar",
+    "condition": "top",
+    "repeat": 2,
+    "order": 30
+   },
+   {
+    "id": "codex-shiftplan-spread-2",
+    "agent": "codex",
+    "seed": "shiftplan",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 31
+   },
+   {
+    "id": "codex-shiftplan-top-2",
+    "agent": "codex",
+    "seed": "shiftplan",
+    "condition": "top",
+    "repeat": 2,
+    "order": 32
+   },
+   {
+    "id": "codex-shiftplan-none-2",
+    "agent": "codex",
+    "seed": "shiftplan",
+    "condition": "none",
+    "repeat": 2,
+    "order": 33
+   },
+   {
+    "id": "codex-mdlinks-top-1",
+    "agent": "codex",
+    "seed": "mdlinks",
+    "condition": "top",
+    "repeat": 1,
+    "order": 34
+   },
+   {
+    "id": "codex-mdlinks-none-1",
+    "agent": "codex",
+    "seed": "mdlinks",
+    "condition": "none",
+    "repeat": 1,
+    "order": 35
+   },
+   {
+    "id": "codex-mdlinks-spread-1",
+    "agent": "codex",
+    "seed": "mdlinks",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 36
+   },
+   {
+    "id": "codex-mdlinks-none-3",
+    "agent": "codex",
+    "seed": "mdlinks",
+    "condition": "none",
+    "repeat": 3,
+    "order": 37
+   },
+   {
+    "id": "codex-mdlinks-top-3",
+    "agent": "codex",
+    "seed": "mdlinks",
+    "condition": "top",
+    "repeat": 3,
+    "order": 38
+   },
+   {
+    "id": "codex-mdlinks-spread-3",
+    "agent": "codex",
+    "seed": "mdlinks",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 39
+   },
+   {
+    "id": "codex-pantry-top-2",
+    "agent": "codex",
+    "seed": "pantry",
+    "condition": "top",
+    "repeat": 2,
+    "order": 40
+   },
+   {
+    "id": "codex-pantry-none-2",
+    "agent": "codex",
+    "seed": "pantry",
+    "condition": "none",
+    "repeat": 2,
+    "order": 41
+   },
+   {
+    "id": "codex-pantry-spread-2",
+    "agent": "codex",
+    "seed": "pantry",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 42
+   },
+   {
+    "id": "codex-shiftplan-top-3",
+    "agent": "codex",
+    "seed": "shiftplan",
+    "condition": "top",
+    "repeat": 3,
+    "order": 43
+   },
+   {
+    "id": "codex-shiftplan-spread-3",
+    "agent": "codex",
+    "seed": "shiftplan",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 44
+   },
+   {
+    "id": "codex-shiftplan-none-3",
+    "agent": "codex",
+    "seed": "shiftplan",
+    "condition": "none",
+    "repeat": 3,
+    "order": 45
+   }
+  ],
+  "claude": [
+   {
+    "id": "claude-tipjar-none-3",
+    "agent": "claude",
+    "seed": "tipjar",
+    "condition": "none",
+    "repeat": 3,
+    "order": 1
+   },
+   {
+    "id": "claude-tipjar-spread-3",
+    "agent": "claude",
+    "seed": "tipjar",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 2
+   },
+   {
+    "id": "claude-tipjar-top-3",
+    "agent": "claude",
+    "seed": "tipjar",
+    "condition": "top",
+    "repeat": 3,
+    "order": 3
+   },
+   {
+    "id": "claude-pantry-top-3",
+    "agent": "claude",
+    "seed": "pantry",
+    "condition": "top",
+    "repeat": 3,
+    "order": 4
+   },
+   {
+    "id": "claude-pantry-none-3",
+    "agent": "claude",
+    "seed": "pantry",
+    "condition": "none",
+    "repeat": 3,
+    "order": 5
+   },
+   {
+    "id": "claude-pantry-spread-3",
+    "agent": "claude",
+    "seed": "pantry",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 6
+   },
+   {
+    "id": "claude-mdlinks-spread-3",
+    "agent": "claude",
+    "seed": "mdlinks",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 7
+   },
+   {
+    "id": "claude-mdlinks-top-3",
+    "agent": "claude",
+    "seed": "mdlinks",
+    "condition": "top",
+    "repeat": 3,
+    "order": 8
+   },
+   {
+    "id": "claude-mdlinks-none-3",
+    "agent": "claude",
+    "seed": "mdlinks",
+    "condition": "none",
+    "repeat": 3,
+    "order": 9
+   },
+   {
+    "id": "claude-shiftplan-none-2",
+    "agent": "claude",
+    "seed": "shiftplan",
+    "condition": "none",
+    "repeat": 2,
+    "order": 10
+   },
+   {
+    "id": "claude-shiftplan-top-2",
+    "agent": "claude",
+    "seed": "shiftplan",
+    "condition": "top",
+    "repeat": 2,
+    "order": 11
+   },
+   {
+    "id": "claude-shiftplan-spread-2",
+    "agent": "claude",
+    "seed": "shiftplan",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 12
+   },
+   {
+    "id": "claude-contacts-spread-1",
+    "agent": "claude",
+    "seed": "contacts",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 13
+   },
+   {
+    "id": "claude-contacts-top-1",
+    "agent": "claude",
+    "seed": "contacts",
+    "condition": "top",
+    "repeat": 1,
+    "order": 14
+   },
+   {
+    "id": "claude-contacts-none-1",
+    "agent": "claude",
+    "seed": "contacts",
+    "condition": "none",
+    "repeat": 1,
+    "order": 15
+   },
+   {
+    "id": "claude-tipjar-top-1",
+    "agent": "claude",
+    "seed": "tipjar",
+    "condition": "top",
+    "repeat": 1,
+    "order": 16
+   },
+   {
+    "id": "claude-tipjar-spread-1",
+    "agent": "claude",
+    "seed": "tipjar",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 17
+   },
+   {
+    "id": "claude-tipjar-none-1",
+    "agent": "claude",
+    "seed": "tipjar",
+    "condition": "none",
+    "repeat": 1,
+    "order": 18
+   },
+   {
+    "id": "claude-contacts-top-3",
+    "agent": "claude",
+    "seed": "contacts",
+    "condition": "top",
+    "repeat": 3,
+    "order": 19
+   },
+   {
+    "id": "claude-contacts-spread-3",
+    "agent": "claude",
+    "seed": "contacts",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 20
+   },
+   {
+    "id": "claude-contacts-none-3",
+    "agent": "claude",
+    "seed": "contacts",
+    "condition": "none",
+    "repeat": 3,
+    "order": 21
+   },
+   {
+    "id": "claude-mdlinks-spread-1",
+    "agent": "claude",
+    "seed": "mdlinks",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 22
+   },
+   {
+    "id": "claude-mdlinks-none-1",
+    "agent": "claude",
+    "seed": "mdlinks",
+    "condition": "none",
+    "repeat": 1,
+    "order": 23
+   },
+   {
+    "id": "claude-mdlinks-top-1",
+    "agent": "claude",
+    "seed": "mdlinks",
+    "condition": "top",
+    "repeat": 1,
+    "order": 24
+   },
+   {
+    "id": "claude-tipjar-top-2",
+    "agent": "claude",
+    "seed": "tipjar",
+    "condition": "top",
+    "repeat": 2,
+    "order": 25
+   },
+   {
+    "id": "claude-tipjar-none-2",
+    "agent": "claude",
+    "seed": "tipjar",
+    "condition": "none",
+    "repeat": 2,
+    "order": 26
+   },
+   {
+    "id": "claude-tipjar-spread-2",
+    "agent": "claude",
+    "seed": "tipjar",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 27
+   },
+   {
+    "id": "claude-pantry-spread-1",
+    "agent": "claude",
+    "seed": "pantry",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 28
+   },
+   {
+    "id": "claude-pantry-none-1",
+    "agent": "claude",
+    "seed": "pantry",
+    "condition": "none",
+    "repeat": 1,
+    "order": 29
+   },
+   {
+    "id": "claude-pantry-top-1",
+    "agent": "claude",
+    "seed": "pantry",
+    "condition": "top",
+    "repeat": 1,
+    "order": 30
+   },
+   {
+    "id": "claude-contacts-top-2",
+    "agent": "claude",
+    "seed": "contacts",
+    "condition": "top",
+    "repeat": 2,
+    "order": 31
+   },
+   {
+    "id": "claude-contacts-spread-2",
+    "agent": "claude",
+    "seed": "contacts",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 32
+   },
+   {
+    "id": "claude-contacts-none-2",
+    "agent": "claude",
+    "seed": "contacts",
+    "condition": "none",
+    "repeat": 2,
+    "order": 33
+   },
+   {
+    "id": "claude-shiftplan-spread-3",
+    "agent": "claude",
+    "seed": "shiftplan",
+    "condition": "spread",
+    "repeat": 3,
+    "order": 34
+   },
+   {
+    "id": "claude-shiftplan-none-3",
+    "agent": "claude",
+    "seed": "shiftplan",
+    "condition": "none",
+    "repeat": 3,
+    "order": 35
+   },
+   {
+    "id": "claude-shiftplan-top-3",
+    "agent": "claude",
+    "seed": "shiftplan",
+    "condition": "top",
+    "repeat": 3,
+    "order": 36
+   },
+   {
+    "id": "claude-mdlinks-spread-2",
+    "agent": "claude",
+    "seed": "mdlinks",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 37
+   },
+   {
+    "id": "claude-mdlinks-top-2",
+    "agent": "claude",
+    "seed": "mdlinks",
+    "condition": "top",
+    "repeat": 2,
+    "order": 38
+   },
+   {
+    "id": "claude-mdlinks-none-2",
+    "agent": "claude",
+    "seed": "mdlinks",
+    "condition": "none",
+    "repeat": 2,
+    "order": 39
+   },
+   {
+    "id": "claude-shiftplan-top-1",
+    "agent": "claude",
+    "seed": "shiftplan",
+    "condition": "top",
+    "repeat": 1,
+    "order": 40
+   },
+   {
+    "id": "claude-shiftplan-spread-1",
+    "agent": "claude",
+    "seed": "shiftplan",
+    "condition": "spread",
+    "repeat": 1,
+    "order": 41
+   },
+   {
+    "id": "claude-shiftplan-none-1",
+    "agent": "claude",
+    "seed": "shiftplan",
+    "condition": "none",
+    "repeat": 1,
+    "order": 42
+   },
+   {
+    "id": "claude-pantry-none-2",
+    "agent": "claude",
+    "seed": "pantry",
+    "condition": "none",
+    "repeat": 2,
+    "order": 43
+   },
+   {
+    "id": "claude-pantry-spread-2",
+    "agent": "claude",
+    "seed": "pantry",
+    "condition": "spread",
+    "repeat": 2,
+    "order": 44
+   },
+   {
+    "id": "claude-pantry-top-2",
+    "agent": "claude",
+    "seed": "pantry",
+    "condition": "top",
+    "repeat": 2,
+    "order": 45
+   }
+  ]
+ }
+}

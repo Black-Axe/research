@@ -1,0 +1,10 @@
+{"step": 1, "model": "muse-glimmer-1.5:30b", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 1.12, "dollars": 0}
+{"step": 2, "model": "muse-glimmer-1.5:30b", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 1.29, "dollars": 0}
+{"step": 3, "model": "muse-glimmer-1.5:30b", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 1.78, "dollars": 0}
+{"step": 4, "model": "muse-glimmer-1.5:30b", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 1.04, "dollars": 0}
+{"step": 5, "model": "muse-glimmer-1.5:30b", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 1.25, "dollars": 0}
+{"step": 6, "model": "muse-glimmer-1.5:30b", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 0.83, "dollars": 0}
+{"step": 7, "model": "muse-glimmer-1.5:30b", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 1.25, "dollars": 0}
+{"step": 8, "model": "muse-glimmer-1.5:30b", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 2.47, "dollars": 0}
+{"step": 9, "model": "muse-glimmer-1.5:30b", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 2.76, "dollars": 0}
+{"step": 10, "model": "muse-glimmer-1.5:30b", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 1.56, "dollars": 0}

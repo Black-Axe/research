@@ -1,0 +1,6 @@
+{"step": 11, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 5.81, "dollars": 0}
+{"step": 12, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 13.81, "dollars": 0}
+{"step": 13, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 5.27, "dollars": 0}
+{"step": 14, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 7.79, "dollars": 0}
+{"step": 15, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 13.31, "dollars": 0}
+{"step": 16, "model": "qwen4-pruned-q4", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 8.43, "dollars": 0}

@@ -1,0 +1,6 @@
+[project]
+name = "tipjar"
+version = "0.6.0"
+description = "Split a restaurant bill between friends, to the cent."
+requires-python = ">=3.9"
+dependencies = []

@@ -1,0 +1,2 @@
+{"module": "joblog.py", "clarified_checks": ["test_start_order"],
+ "clarification": "variant-b adds one sentence: return ids ordered by absolute start time, ties by file order."}

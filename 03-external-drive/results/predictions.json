@@ -1,0 +1,14 @@
+{
+  "P1": {
+    "detail": "40 of 40 valid warm calls held; blocks with both warm calls valid: {1: 10, 2: 10}",
+    "outcome": "supported"
+  },
+  "P2": {
+    "detail": "median 3.706, 95% interval 3.608 to 3.737, blocks {1: 10, 2: 10}",
+    "outcome": "supported"
+  },
+  "P3": {
+    "detail": "median 0.002 (share), 95% interval 0.001 to 0.005, blocks {1: 10, 2: 10}",
+    "outcome": "supported"
+  }
+}

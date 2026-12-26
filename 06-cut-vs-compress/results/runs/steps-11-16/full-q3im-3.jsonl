@@ -1,0 +1,6 @@
+{"step": 11, "model": "qwen4-full-q3im", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 5.98, "dollars": 0}
+{"step": 12, "model": "qwen4-full-q3im", "passed": false, "tests_passed": false, "stopped": "timed out", "rescued": true, "minutes": 20.01, "dollars": 0}
+{"step": 13, "model": "qwen4-full-q3im", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 5.06, "dollars": 0}
+{"step": 14, "model": "qwen4-full-q3im", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 2.45, "dollars": 0}
+{"step": 15, "model": "qwen4-full-q3im", "passed": false, "tests_passed": false, "stopped": "timed out", "rescued": true, "minutes": 20.01, "dollars": 0}
+{"step": 16, "model": "qwen4-full-q3im", "passed": true, "tests_passed": true, "stopped": "", "rescued": false, "minutes": 2.38, "dollars": 0}

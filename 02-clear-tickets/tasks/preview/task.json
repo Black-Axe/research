@@ -1,0 +1,2 @@
+{"module": "preview.py", "clarified_checks": ["test_limit_counts_ellipsis"],
+ "clarification": "variant-b adds: the ellipsis counts toward limit; a preview is never longer than limit."}

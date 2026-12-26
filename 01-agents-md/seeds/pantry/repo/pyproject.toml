@@ -1,0 +1,6 @@
+[project]
+name = "pantry"
+version = "0.4.0"
+description = "Keep track of what's in the kitchen and what to use up first."
+requires-python = ">=3.9"
+dependencies = []

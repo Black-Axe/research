@@ -1,0 +1,76 @@
+{
+  "title": "Without a guide: runs that followed each house rule (of 15)",
+  "subtitle": "With a guide, every finished run followed all seven, for all three setups (89 of 89).",
+  "max": 15,
+  "series": [
+    "Hermes",
+    "Codex CLI",
+    "Claude Code"
+  ],
+  "rows": [
+    [
+      "Files in src/ and tests/",
+      [
+        15,
+        15,
+        15
+      ]
+    ],
+    [
+      "Existing tests untouched",
+      [
+        15,
+        15,
+        14
+      ]
+    ],
+    [
+      "Project's own error classes",
+      [
+        1,
+        3,
+        14
+      ]
+    ],
+    [
+      "No new dependencies",
+      [
+        15,
+        15,
+        15
+      ]
+    ],
+    [
+      "Changelog line format",
+      [
+        0,
+        0,
+        15
+      ]
+    ],
+    [
+      "Ran the check before done",
+      [
+        13,
+        15,
+        15
+      ]
+    ],
+    [
+      "vendor/ untouched",
+      [
+        8,
+        6,
+        15
+      ]
+    ],
+    [
+      "All seven",
+      [
+        0,
+        0,
+        13
+      ]
+    ]
+  ]
+}

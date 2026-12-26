@@ -1,0 +1,16 @@
+{
+  "method": ["tasks/**", "grade.py", "outcomes.py", "summarize.py", "selfcheck.py", "run_hermes.py"],
+  "schedule": {"file": "results/manifest.json", "select": ["runs", "*"], "id": "{task}/{variant}-{run}"},
+  "results": {"file": "results/results.jsonl", "id": "{task}/{variant}-{run}"},
+  "artifacts": "{task}/{variant}-{run}",
+  "reproduce": [
+    {"cmd": ["python3", "make_chart.py"], "outputs": ["chart.json", "chart.svg", "chart-print.svg"]},
+    {"cmd": ["python3", "selfcheck.py"], "outputs": []}
+  ],
+  "deviations": [
+    {"files": [], "affects_scores": true,
+     "what": "The method was never frozen: the first runs started (2026-12-17 23:50) before the tasks and graders were first committed (2026-12-18 00:03)."},
+    {"files": ["tasks/joblog/grader/hidden.py", "tasks/ledger/grader/hidden.py", "tasks/preview/grader/hidden.py", "tasks/preview/grader/reference.py"], "affects_scores": true,
+     "what": "Hidden checks were tightened after the runs and all 40 runs re-scored. No run's pass/fail result changed, but checks were edited after results were seen."}
+  ]
+}

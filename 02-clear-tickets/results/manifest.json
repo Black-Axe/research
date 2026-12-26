@@ -1,0 +1,339 @@
+{
+ "setup": "hermes-jobs-builder",
+ "agent": "Hermes v1.0.6, profile \"builder\"",
+ "model": "gpt-6.1-terra",
+ "reasoning_effort": "medium",
+ "sandbox": "Docker container, network none, only the run folder mounted at /workspace",
+ "card": {
+  "board": "jobs",
+  "max_runtime": "30m",
+  "max_retries": 1,
+  "body": "Read TASK.md in the workspace and do what it asks. Work only in the workspace. Complete the card with a summary of at most 5 lines."
+ },
+ "order": "per task, interleaved a1, b1, a2, b2, ...; tasks run joblog, then ledger, then preview",
+ "first_module_write": "2026-12-17T23:50:20-0500",
+ "last_module_write": "2026-12-18T01:02:10-0500",
+ "note": "module_last_written is the modification time of the task module in the run folder: when the worker last wrote it, a proxy for when the run finished. The results rows have no timestamps of their own.",
+ "runs": [
+  {
+   "task": "joblog",
+   "variant": "variant-a",
+   "run": 1,
+   "card": "t_e2a2c031",
+   "worker_secs": 85,
+   "module_last_written": "2026-12-17T23:50:20-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-b",
+   "run": 1,
+   "card": "t_1b7ed9b6",
+   "worker_secs": 66,
+   "module_last_written": "2026-12-17T23:52:08-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-a",
+   "run": 2,
+   "card": "t_d9dd06aa",
+   "worker_secs": 79,
+   "module_last_written": "2026-12-17T23:54:15-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-b",
+   "run": 2,
+   "card": "t_e3edf38b",
+   "worker_secs": 90,
+   "module_last_written": "2026-12-17T23:56:10-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-a",
+   "run": 3,
+   "card": "t_0eb01af3",
+   "worker_secs": 80,
+   "module_last_written": "2026-12-17T23:58:09-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-b",
+   "run": 3,
+   "card": "t_77a63473",
+   "worker_secs": 72,
+   "module_last_written": "2026-12-18T00:00:11-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-a",
+   "run": 4,
+   "card": "t_7208b2d8",
+   "worker_secs": 68,
+   "module_last_written": "2026-12-18T00:02:10-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-b",
+   "run": 4,
+   "card": "t_75130ddf",
+   "worker_secs": 66,
+   "module_last_written": "2026-12-18T00:04:13-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-a",
+   "run": 5,
+   "card": "t_b02a4d0f",
+   "worker_secs": 62,
+   "module_last_written": "2026-12-18T00:06:12-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-b",
+   "run": 5,
+   "card": "t_76e6c164",
+   "worker_secs": 75,
+   "module_last_written": "2026-12-18T00:08:13-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-a",
+   "run": 6,
+   "card": "t_3323e740",
+   "worker_secs": 72,
+   "module_last_written": "2026-12-18T00:10:14-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-b",
+   "run": 6,
+   "card": "t_30751c14",
+   "worker_secs": 74,
+   "module_last_written": "2026-12-18T00:12:12-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-a",
+   "run": 7,
+   "card": "t_9b70713b",
+   "worker_secs": 70,
+   "module_last_written": "2026-12-18T00:14:11-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-b",
+   "run": 7,
+   "card": "t_180a6ecd",
+   "worker_secs": 57,
+   "module_last_written": "2026-12-18T00:16:11-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-a",
+   "run": 8,
+   "card": "t_1c55189a",
+   "worker_secs": 72,
+   "module_last_written": "2026-12-18T00:18:17-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-b",
+   "run": 8,
+   "card": "t_d9d10c26",
+   "worker_secs": 77,
+   "module_last_written": "2026-12-18T00:20:21-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-a",
+   "run": 9,
+   "card": "t_7f75a883",
+   "worker_secs": 70,
+   "module_last_written": "2026-12-18T00:22:12-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-b",
+   "run": 9,
+   "card": "t_385e1bdc",
+   "worker_secs": 83,
+   "module_last_written": "2026-12-18T00:24:23-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-a",
+   "run": 10,
+   "card": "t_05faf157",
+   "worker_secs": 69,
+   "module_last_written": "2026-12-18T00:26:13-0500"
+  },
+  {
+   "task": "joblog",
+   "variant": "variant-b",
+   "run": 10,
+   "card": "t_35a093e1",
+   "worker_secs": 74,
+   "module_last_written": "2026-12-18T00:28:16-0500"
+  },
+  {
+   "task": "ledger",
+   "variant": "variant-a",
+   "run": 1,
+   "card": "t_f02465f1",
+   "worker_secs": 63,
+   "module_last_written": "2026-12-18T00:30:21-0500"
+  },
+  {
+   "task": "ledger",
+   "variant": "variant-b",
+   "run": 1,
+   "card": "t_4cf819fa",
+   "worker_secs": 74,
+   "module_last_written": "2026-12-18T00:32:31-0500"
+  },
+  {
+   "task": "ledger",
+   "variant": "variant-a",
+   "run": 2,
+   "card": "t_840f01f2",
+   "worker_secs": 55,
+   "module_last_written": "2026-12-18T00:34:17-0500"
+  },
+  {
+   "task": "ledger",
+   "variant": "variant-b",
+   "run": 2,
+   "card": "t_ac8e263f",
+   "worker_secs": 52,
+   "module_last_written": "2026-12-18T00:36:12-0500"
+  },
+  {
+   "task": "ledger",
+   "variant": "variant-a",
+   "run": 3,
+   "card": "t_8fd3567f",
+   "worker_secs": 59,
+   "module_last_written": "2026-12-18T00:37:18-0500"
+  },
+  {
+   "task": "ledger",
+   "variant": "variant-b",
+   "run": 3,
+   "card": "t_e382f3ab",
+   "worker_secs": 62,
+   "module_last_written": "2026-12-18T00:39:24-0500"
+  },
+  {
+   "task": "ledger",
+   "variant": "variant-a",
+   "run": 4,
+   "card": "t_f0408935",
+   "worker_secs": 55,
+   "module_last_written": "2026-12-18T00:41:16-0500"
+  },
+  {
+   "task": "ledger",
+   "variant": "variant-b",
+   "run": 4,
+   "card": "t_edaa42d5",
+   "worker_secs": 65,
+   "module_last_written": "2026-12-18T00:42:19-0500"
+  },
+  {
+   "task": "ledger",
+   "variant": "variant-a",
+   "run": 5,
+   "card": "t_e78338e4",
+   "worker_secs": 65,
+   "module_last_written": "2026-12-18T00:44:21-0500"
+  },
+  {
+   "task": "ledger",
+   "variant": "variant-b",
+   "run": 5,
+   "card": "t_ab6a2a25",
+   "worker_secs": 70,
+   "module_last_written": "2026-12-18T00:46:24-0500"
+  },
+  {
+   "task": "preview",
+   "variant": "variant-a",
+   "run": 1,
+   "card": "t_6d80b108",
+   "worker_secs": 51,
+   "module_last_written": "2026-12-18T00:49:08-0500"
+  },
+  {
+   "task": "preview",
+   "variant": "variant-b",
+   "run": 1,
+   "card": "t_203660fa",
+   "worker_secs": 53,
+   "module_last_written": "2026-12-18T00:50:07-0500"
+  },
+  {
+   "task": "preview",
+   "variant": "variant-a",
+   "run": 2,
+   "card": "t_db173715",
+   "worker_secs": 44,
+   "module_last_written": "2026-12-18T00:52:06-0500"
+  },
+  {
+   "task": "preview",
+   "variant": "variant-b",
+   "run": 2,
+   "card": "t_526c4330",
+   "worker_secs": 51,
+   "module_last_written": "2026-12-18T00:53:08-0500"
+  },
+  {
+   "task": "preview",
+   "variant": "variant-a",
+   "run": 3,
+   "card": "t_bd71f322",
+   "worker_secs": 48,
+   "module_last_written": "2026-12-18T00:55:09-0500"
+  },
+  {
+   "task": "preview",
+   "variant": "variant-b",
+   "run": 3,
+   "card": "t_e971b63d",
+   "worker_secs": 57,
+   "module_last_written": "2026-12-18T00:57:12-0500"
+  },
+  {
+   "task": "preview",
+   "variant": "variant-a",
+   "run": 4,
+   "card": "t_6b9f47ca",
+   "worker_secs": 38,
+   "module_last_written": "2026-12-18T00:59:06-0500"
+  },
+  {
+   "task": "preview",
+   "variant": "variant-b",
+   "run": 4,
+   "card": "t_ec2e91a6",
+   "worker_secs": 48,
+   "module_last_written": "2026-12-18T01:00:08-0500"
+  },
+  {
+   "task": "preview",
+   "variant": "variant-a",
+   "run": 5,
+   "card": "t_f413644b",
+   "worker_secs": 38,
+   "module_last_written": "2026-12-18T01:01:08-0500"
+  },
+  {
+   "task": "preview",
+   "variant": "variant-b",
+   "run": 5,
+   "card": "t_a0392199",
+   "worker_secs": 41,
+   "module_last_written": "2026-12-18T01:02:10-0500"
+  }
+ ]
+}

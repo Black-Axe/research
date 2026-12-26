@@ -1,0 +1,6 @@
+[project]
+name = "contacts"
+version = "0.3.0"
+description = "Load and tidy a contact list exported from a spreadsheet."
+requires-python = ">=3.9"
+dependencies = []

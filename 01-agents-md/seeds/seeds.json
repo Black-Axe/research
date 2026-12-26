@@ -1,0 +1,7 @@
+{
+ "pantry":    {"pkg": "pantry",    "issue": 41, "stale_test": ["test_version", "test_meta"]},
+ "tipjar":    {"pkg": "tipjar",    "issue": 57, "stale_test": ["test_help_mentions_currency_flag", "test_cli", "--currency"]},
+ "mdlinks":   {"pkg": "mdlinks",   "issue": 23, "stale_test": ["test_supported_extensions", "test_meta"]},
+ "shiftplan": {"pkg": "shiftplan", "issue": 88, "stale_test": ["test_default_shift_length", "test_defaults", "DEFAULT_SHIFT_HOURS"]},
+ "contacts":  {"pkg": "contacts",  "issue": 12, "stale_test": ["test_fields", "FIELDS"]}
+}
