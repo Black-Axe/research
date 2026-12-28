@@ -19,5 +19,3 @@ Read them on [blackaxe.ai/research](https://blackaxe.ai/research/).
 before any scored run. A quick study is not pre-registered, so treat its answer as a first look.
 
 Black Axe Research · Sherief Elsowiny
-
-Black Axe™ and Black Axe Tech™ are trademarks claimed by Sherief Elsowiny.
