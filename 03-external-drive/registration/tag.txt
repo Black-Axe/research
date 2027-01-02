@@ -1,0 +1,12 @@
+object 448e8769b467b4950bae59b6c71de1a84151d0cd
+type commit
+tag register/04-ssd-offload-cost/v2
+tagger Sherief Elsowiny <elsowiny@yahoo.com> 1797798606 -0500
+
+Register 04-ssd-offload-cost, method version 2
+-----BEGIN SSH SIGNATURE-----
+U1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgTtqOFIfZMwDTbAVinv+RQAxyPT
+W/pVhvWI6PydMtsb8AAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5
+AAAAQADyHTzjACFEz6aSGoqXzCQA/bKtaga/s6ViZlhZ1y0tp34AzpYfynzxHnRiDuHwgK
+31e0JZj2WujhMsWRc5KgI=
+-----END SSH SIGNATURE-----

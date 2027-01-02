@@ -80,3 +80,13 @@ python3 -I analysis/analyze.py
 This regenerates `results/summary.json` and `results/predictions.json` from the recorded attempts. The raw results, schedule, analysis code, and attempt manifests are included with the study.
 
 Black Axe Research · 2026-12-21 · Sherief Elsowiny
+
+## Check the registration
+
+```
+python3 registration/verify.py
+```
+
+It checks the signature on the registration tag and that the method, runner, analysis and schedule here are the signed
+ones. When it was signed this folder was named `04-ssd-offload-cost`. The date in the signature comes from the author's
+own computer and was not timestamped by a third party; this proof was added on 2027-01-02, after the study was published.
