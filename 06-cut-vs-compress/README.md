@@ -1,7 +1,7 @@
 <!-- study: 06 | date: 2026-12-25 -->
 # Fitting a 35B model on a 48 GB Mac: cut experts, or compress harder?
 
-*Quick study, not pre-registered.*
+*Study, not registered.*
 
 ## TL;DR
 - The uncut 4-bit copy of Qwen4-35B-A3B fit (37.0 GiB) and passed 15 of 16 coding steps (middle of three runs). The

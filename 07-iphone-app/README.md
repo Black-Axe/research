@@ -1,7 +1,7 @@
 <!-- study: 07 | date: 2026-12-25 -->
 # Can a free local model build a small iPhone app on a 48 GB Mac?
 
-*Quick study, not pre-registered.*
+*Study, not registered.*
 
 ## TL;DR
 - Yes, when the work was split into 12 written steps: Muse Glimmer 1.5 30b, running free on a 48 GB Mac, passed all 12 build steps in each of

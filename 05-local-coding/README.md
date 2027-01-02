@@ -1,7 +1,7 @@
 <!-- study: 05 | date: 2026-12-25 -->
 # Can a free local model do real coding work on a 48 GB Mac?
 
-*Quick study, not pre-registered.*
+*Study, not registered.*
 
 ## TL;DR
 - Yes, for small, clearly described changes to one small app: Muse Glimmer 1.5 30b, running free on a 48 GB Mac, passed

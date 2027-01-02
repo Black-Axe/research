@@ -11,7 +11,7 @@
   error classes, and leaving `vendor/` alone.
 - **The setups differed most when the guide was missing.** Claude Code followed all seven in 13 of 15 runs, Hermes
   and Codex CLI in 0 of 15 each.
-- **This is a field test, not a benchmark:** one setup per agent, five small repos and short tasks.
+- **This study is not a benchmark:** one setup per agent, five small repos and short tasks.
 
 ![Without a guide, runs that followed each house rule, per setup](chart.svg)
 

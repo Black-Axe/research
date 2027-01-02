@@ -1,7 +1,7 @@
 <!-- study: 04 | date: 2026-12-25 -->
 # Does giving a coding agent fewer tools make it cheaper?
 
-*Quick study, not pre-registered.*
+*Study, not registered.*
 
 ## TL;DR
 - Four tools instead of Claude Code's default set cost less: 10% less per passed step for Haiku, 14% for Sonnet.
